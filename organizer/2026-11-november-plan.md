@@ -9,12 +9,11 @@
 1. **Networking:** reach **20 community partners** (about 5 a week), by email and in person. Visit at least **6 places** with brochures.
 2. **Social media:** post **3 videos a week** (12 this month) for Pierce County moms and moms-to-be. Spend 10 minutes a day replying to comments and messages.
 3. **Agency launch (Phase 1 and 2):** decide employees or contractors, get insurance quotes, set pay rates, finalize agreements, and **post the employment ad by Nov 20**.
-4. **Clients:** be fully present for **Makayla** (due Nov 27) and **Jarahzyanai** (due Dec 10), and fill **3 postpartum spots for December**.
+4. **Clients:** be fully present for **Jarahzyanai** (due Dec 10), and fill **3 postpartum spots for December**.
 5. **Newsletter:** check November's results, and write the **December newsletter** by Nov 25.
 
 ## 📌 Dates to hold
 
-- **On call for Makayla:** Nov 13 – Dec 11 (due Nov 27)
 - **On call for Jarahzyanai:** Nov 26 – Dec 24 (due Dec 10)
 - **Tue, Nov 10:** Cascade Eye 8 AM · Makayla's doctor appointment with you, 3:30 PM, Puyallup
 - **Wed, Nov 11:** Veterans Day (a gentle day to honor military families)
@@ -55,7 +54,6 @@
 
 **Clients and admin**
 - [ ] Reach out to **Tyara** (baby born Oct 31 🎉) about postpartum time this week, and confirm a visit with **Shalon** (maybe Tue)
-- [ ] On call for Makayla begins **Fri, Nov 13**: birth bag packed, phone charged, back-up doula confirmed
 - [ ] Submit the mid-month Swedish invoice by **Sun, Nov 15**
 - [ ] Check **November newsletter** results in Kit and share with Claude
 
@@ -93,7 +91,7 @@
 - [ ] Ask Claude for the **December newsletter** (Google Doc) by Wed, Nov 25
 
 **Clients**
-- [ ] Makayla's due date **Fri, Nov 27** · On call for Jarahzyanai begins **Thu, Nov 26**
+- [ ] On call for Jarahzyanai begins **Thu, Nov 26**: birth bag packed, phone charged, back-up doula confirmed
 
 ## Week 4 · Nov 30 – Dec 5 · Wrap up and look ahead
 
