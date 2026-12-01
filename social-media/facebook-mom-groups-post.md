@@ -79,7 +79,7 @@ Whether you're planning a hospital birth, a birth center birth, or a home birth,
 to feel supported, informed, and cared for.
 
 💛 Apple Health, private pay, Carrot, and payment plans accepted.
-🌸 Due this winter or spring? I'd love to hear from you.
+🌸 Due in January, February, or March? I'd love to hear from you.
 
 Send me a message or comment below to set up a free, no-pressure discovery call.
 
