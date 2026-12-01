@@ -150,6 +150,7 @@ Due dates: **Oct 25** and **Dec 10** (birth clients; the Dec 10 mama is the same
 | Tacoma Urban League (health program) | Nonprofit, maternal and child health | Nov 13, 2026, by email | Nonprofit outreach email (birth + postpartum, Medicaid/Apple Health). Follow up around Nov 20 |
 | Multicultural Child and Family Hope Center | Nonprofit, moms' support group | Nov 13, 2026, by email | Same email. Follow up around Nov 20 |
 | Catholic Community Services (Tahoma Family Center / PREPARES) | Nonprofit, pregnancy and parenting support | Nov 13, 2026, by email | Same email. Follow up around Nov 20 |
+| Wright Choice Child Development Center (Rejie Wright, owner) | Childcare center in Darlene's neighborhood (Lakewood/Tacoma) | Dec 2026: stopped by (owner in classroom); Facebook DM via Tacoma Moms group | Drop off brochures for families; Darlene also asked to join their on-call / substitute list |
 
 ---
 
