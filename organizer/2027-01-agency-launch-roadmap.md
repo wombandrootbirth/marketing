@@ -1,9 +1,11 @@
-# Agency Launch Roadmap · January 2027
+# Agency Launch Roadmap · March 2027
 
 *A gentle, week-by-week path to opening Womb & Root as a postpartum agency with a team. Darlene
 keeps serving her own clients the whole time, so each week holds only 3–5 launch tasks.*
 
-**Launch goal:** welcome the first Womb & Root team doula(s) and announce the agency in **January 2027**.
+**Launch goal:** welcome the first Womb & Root team doula(s) and announce the agency during **World Doula Week, March 22–28, 2027**.
+
+> **Updated Nov 27, 2026:** the launch moved from January to March, so Darlene can focus on booking her own clients first. New timeline: **December**, SBDC appointment and employees-or-contractors decision · **January**, employment ad, insurance quotes, pay rates, agreements · **February**, interviews, onboarding, Standards of Care, training · **March**, team bios, launch newsletter and posts. The phase dates below are the original January timeline.
 
 > **Items marked "confirm"** are rules that depend on Washington law or Darlene's setup. Check them
 > with a free advisor at the **Washington SBDC** (Small Business Development Center), an

@@ -11,12 +11,10 @@ November plan, the launch roadmap, and the networking directory.*
 - **To get there:** about **8 discovery calls in the next 3 weeks**. Most families who book come from
   warm referrals and fast replies to leads.
 
-## 🌱 A gentle recommendation on the agency launch
+## 🌱 Agency launch: moved to March 2027 ✓
 
-The agency needs a steady flow of clients **before** it can support a team. Consider moving the
-launch to **World Doula Week, March 22–28, 2027**, a meaningful moment to open. In December, do only
-two launch tasks: book the **SBDC appointment** and decide **employees or contractors**.
-*(This is Darlene's decision. If January 1 still feels right, the roadmap stays as it is.)*
+Decided Nov 27: the agency launches during **World Doula Week, March 22–28, 2027**. In December, do
+only two launch tasks: book the **SBDC appointment** and decide **employees or contractors**.
 
 ---
 
@@ -37,20 +35,16 @@ two launch tasks: book the **SBDC appointment** and decide **employees or contra
 **3. Ask the Apple Health plans to refer to you**
 - [ ] Call or email the maternity or care-coordination teams at the Apple Health plans (for example **Molina, Community Health Plan of Washington, Wellpoint, Coordinated Care, UnitedHealthcare Community Plan**). Ask how doulas get added to their referral lists. *(Confirm current plan names and contacts.)*
 
-**4. A December offer: "The Gift of Rest" 🎁**
-- [ ] Offer **postpartum gift certificates** for grandparents, friends, and baby showers. For example: Golden Hours day support, a Steam & Settle visit, or meal prep.
-- [ ] Post it for **Small Business Saturday (Nov 28)** and **Giving Tuesday (Dec 1)**, and include it in the December newsletter
-
-**5. Facebook mom groups**
+**4. Facebook mom groups**
 - [ ] Post in **2–3 new groups a day**: the postpartum post on some days and the birth + postpartum post on others (`social-media/facebook-mom-groups-post.md`)
 
-**6. Overdue follow-ups (one short email each)**
+**5. Overdue follow-ups (one short email each)**
 - [ ] Jane at **The Starter Set** (registry consultant role: a wonderful way to meet expecting families)
 - [ ] **Tacoma Urban League** · **Multicultural Child and Family Hope Center** · **Catholic Community Services (PREPARES)**
 - [ ] **Wellspring Midwifery** · **River Lactation** · **Natural Beginnings Midwifery Care** · **Family Connects** (call back)
 
-**7. December newsletter**
-- [ ] Ask Claude to write it: "Now booking December – March" + the Gift of Rest offer. Send **Wed, Dec 2**.
+**6. December newsletter**
+- [ ] "Now booking December – March" for birth and postpartum. Send **Wed, Dec 2**. *(Gift certificates: not at this time.)*
 
 ---
 
@@ -64,7 +58,7 @@ two launch tasks: book the **SBDC appointment** and decide **employees or contra
 - [ ] **Google Business Profile:** one post a week, and reply to every review
 - [ ] Book the **SBDC** appointment, and decide **employees or contractors**
 
-## 📅 If the launch moves to March
+## 📅 Launch timeline (March 2027)
 
 - **January:** finalize and post the employment ad · insurance quotes · pay rates · agreements
 - **February:** interviews · onboarding paperwork · Standards of Care handbook · training
