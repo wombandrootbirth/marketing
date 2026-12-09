@@ -55,6 +55,7 @@ Until the team grows, outreach should fit Darlene's own capacity.
 **Client updates (Nov 9):** Tyara had her baby **Oct 31** 🎉 (Darlene reaching out Nov 10 about postpartum time this week). Shalon: possible visit Tue, Nov 10, waiting to hear back. Neither is on the calendar yet; add only when Darlene confirms.
 
 **Dec 7:** Nay (Jarahzyanai) had her baby boy, **Jaymoni**, Dec 7 at 11:55 AM 🎉. Announcement made in the Birth Announcement Templates canvas.
+**Birth announcements: social media only** (Instagram & Facebook, 1080×1350). No print flyers. Canvas: https://claude.ai/artifact/RF7oGR9RV6gZtYJhz7BL8R
 
 **Nov 27 · Client reset:** Darlene has no booked clients right now, so booking comes first. Plan: `organizer/2026-11-27-client-reset-plan.md` **Agency launch moved to March 2027** (World Doula Week, Mar 22–28). Jarahzyanai ("Nay," EDD Dec 10) is still a client. November newsletter went out; December newsletter due Dec 2: [Google Doc](https://docs.google.com/document/d/1RL7p1B_5VjCG4NfiFjWE4NITQLnXHAC6i-KixyNumG0/edit) · `newsletters/2026-12-newsletter.md`. No gift certificates for now.
 
