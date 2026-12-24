@@ -25,6 +25,8 @@ embodiment coaching, serving families through the sacred postpartum season.
 - **In replies to inquiries (Bornbir, DoulaMatch, email):** don't send families to the contact page.
   Invite them to **reply to schedule a discovery call**, and point them to **www.wombandrootbirth.com**
   for postpartum packages, prices, and offerings. Signature ends with www.wombandrootbirth.com.
+  **No prices in replies** unless Darlene asks for them. Payment line: **Medicaid (Apple Health), private
+  pay, Carrot, and payment plans.**
 - Phone: (206) 409-9747 · Email: info@wombandrootbirth.com
 - **Business name:** Womb & Root Birthing Services (use this name everywhere)
 
