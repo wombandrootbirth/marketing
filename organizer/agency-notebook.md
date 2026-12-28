@@ -54,6 +54,8 @@ Until the team grows, outreach should fit Darlene's own capacity.
 
 **Client updates (Nov 9):** Tyara had her baby **Oct 31** 🎉 (Darlene reaching out Nov 10 about postpartum time this week). Shalon: possible visit Tue, Nov 10, waiting to hear back. Neither is on the calendar yet; add only when Darlene confirms.
 
+**Dec 27:** Rakia & Marco welcomed baby girl **Anayah Yvonne**, Dec 27 at 6:45 PM 🎉. Social announcement made in the Birth Announcement Templates canvas.
+
 **Dec 7:** Nay (Jarahzyanai) had her baby boy, **Jaymoni**, Dec 7 at 11:55 AM 🎉. Announcement made in the Birth Announcement Templates canvas.
 **Birth announcements: social media only** (Instagram & Facebook, 1080×1350). No print flyers. Canvas: https://claude.ai/artifact/RF7oGR9RV6gZtYJhz7BL8R
 
